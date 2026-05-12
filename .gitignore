@@ -1,0 +1,123 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+
+# Visual Studio Code
+*.code-workspace
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# ReSharper
+.idea/
+*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Local Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Database files
+*.db
+*.mdb
+*.sqlite
+*.sqlite3
+*.ldf
+
+# NuGet package files
+*.nupkg
+*.snupkg
+.nuget/
+
+# NPM dependencies (if using Node.js for frontend)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build folder
+[Bb]uild/
+[Dd]ist/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Rider
+.idea/
+*.sln.iml
+
+# IntelliJ
+.idea/
+
+# Visual Studio
+launchSettings.json
+
+# Application settings
+appsettings.local.json
+appsettings.*.local.json
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Test Results
+TestResults/
+*.trx
+*.coverage
+
+# Coverage reports
+coverage/
+.coverage
+.coveragerc
+
+# Local development artifacts
+artifacts/
+publish/
+
+# Entity Framework migrations (optional - uncomment if you want to ignore migrations)
+# Migrations/
+
+# Authentication tokens/secrets (be careful with sensitive data)
+*.jks
+*.keystore
